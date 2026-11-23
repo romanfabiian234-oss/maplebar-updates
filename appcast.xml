@@ -2,11 +2,19 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
+    <item>
+      <title>MapleBar 1.2.0</title>
+      <pubDate>Mon, 23 Nov 2026 06:48:57 +0000</pubDate>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/romanfabiian234-oss/maplebar-updates/releases/download/maplebar-v1.2.0/MapleBar-macos-arm64-1.2.0.zip" length="44187095" type="application/octet-stream" sparkle:edSignature="nv6k7Ih8br2Pt5BLFOm5AxTJuzt45TXJ+Cf33/YtFfJBWZuO3N0oLVOAFMimYkqpcLqPIiUSQ4GTbKDTp4BVBA=="></enclosure>
+    </item>
     <title>MapleBar Updates</title>
     <link>https://github.com/romanfabiian234-oss/maplebar-updates</link>
     <description>Independent, signed macOS updates for MapleBar.</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XTwcKHUxExto9RhUW/uZzBHFRRupP7K4dyXF/Ni1rep/OKK4M/wlnq+dlzQ32AxiGtlq59aafQzmVWeY/zm+Ag==
-length: 598
+edSignature: 2fdzALdwcwbtFGZfQEHFUXo9NkERKkcvGDZ6IawkyQZc97/nyYVAyh7zGolyFKrCPysUxV29LRP+fIcpNK5UDw==
+length: 1218
 -->
